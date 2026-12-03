@@ -1,6 +1,6 @@
 cask "tidix" do
-  version "1.7.0.1025"
-  sha256 "3c979ea7ebf1886b770656ca0eee73b359b3ceb3c2c1486793c4aea313ab9335"
+  version "1.8.0.1058"
+  sha256 "247f823212bfdbd1428719742ef1bd0f20a362edf2a265b5652e2ad7e9bb5037"
 
   url "https://downloads.tidix.app/Tidix-#{version}.dmg"
   name "Tidix"
